@@ -19,7 +19,7 @@ GRAY = (230, 230, 230)
 
 # 이미지 파일을 로드
 def load_img(name, size=None):
-    path = f"images/{name}"
+    path = f"https://raw.githubusercontent.com/alskdjfhg212/dimigo_1621/tree/main/images/{name}"
     try:
         img = pygame.image.load(path).convert_alpha()
         if size:
@@ -29,29 +29,29 @@ def load_img(name, size=None):
         return pygame.Surface(size if size else (100, 100))
 
 
-background_img = load_img("배경.png", (WIDTH, HEIGHT))
+background_img = load_img("baegyeong.png", (WIDTH, HEIGHT))
 
-player_idle = load_img("플레이어.png", (250, 250))
-enemy_idle = load_img("상대.png", (250, 250))
+player_idle = load_img("player.png", (250, 250))
+enemy_idle = load_img("sangdae.png", (250, 250))
 
-player_attack = load_img("발사.png", (150, 150))
-player_defend = load_img("방패.png", (150, 150))
-player_reload = load_img("장전.png", (150, 150))
+player_attack = load_img("balsa.png", (150, 150))
+player_defend = load_img("bangpae.png", (150, 150))
+player_reload = load_img("jangjeon.png", (150, 150))
 
-enemy_attack = load_img("적 발사.png", (150, 150))
-enemy_defend = load_img("적 방패.png", (150, 150))
-enemy_reload = load_img("적 장전.png", (150, 150))
+enemy_attack = load_img("jeokbalsa.png", (150, 150))
+enemy_defend = load_img("jeokbangpae.png", (150, 150))
+enemy_reload = load_img("jeokjangjeon.png", (150, 150))
 
-img_bullet = load_img("총알개수.png", (40, 40))
-img_heart = load_img("피 개수.png", (40, 40))
+img_bullet = load_img("chongalgesu.png", (40, 40))
+img_heart = load_img("pigaesu.png", (40, 40))
 
 try:
     # 효과음 로드
-    sound_shoot = pygame.mixer.Sound("audios/총.mp3")
-    sound_reload = pygame.mixer.Sound("audios/장전.mp3")
-    sound_block = pygame.mixer.Sound("audios/방어.mp3")
-    sound_win = pygame.mixer.Sound("audios/승리.mp3")
-    sound_lose = pygame.mixer.Sound("audios/패배.mp3")
+    sound_shoot = pygame.mixer.Sound("audios/chong.mp3")
+    sound_reload = pygame.mixer.Sound("audios/jangjeon.mp3")
+    sound_block = pygame.mixer.Sound("audios/bangeo.mp3")
+    sound_win = pygame.mixer.Sound("audios/win.mp3")
+    sound_lose = pygame.mixer.Sound("audios/defeat.mp3")
 
     # 배경음악 로드
     pygame.mixer.music.load("audios/bgm.mp3")
